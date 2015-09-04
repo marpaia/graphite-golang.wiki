@@ -1,0 +1,1 @@
+I had a lot of issues trying to get this to work. Can you explain the config more? How do I define that in my script?
